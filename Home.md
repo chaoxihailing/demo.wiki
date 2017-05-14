@@ -13,5 +13,5 @@ MD5Hash算法作用：
        1：防止数据被篡改      
        2：防止直接看到明文 ps:在密码存储中，即使采用md5存储密码也是有可能出现安全漏洞的，比如撞库的暴力破解
        3：数字签名
-[github](https://en.wikipedia.org/wiki/Hash-based_message_authentication_code)
-[[https://github.com/chaoxihailing/demo/wiki/Home/_edit|https://en.wikipedia.org/wiki/Hash-based_message_authentication_code]]
+[数据加密参考](https://en.wikipedia.org/wiki/Hash-based_message_authentication_code)
+
